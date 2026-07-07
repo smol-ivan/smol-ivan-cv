@@ -1,0 +1,117 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[left=0.75in,top=0.75in,right=0.75in,bottom=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{array}
+
+% Configuración de enlaces
+\hypersetup{
+    colorlinks=true,
+    urlcolor=black,
+}
+
+% Configuración de las listas internas
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=2pt,bottomsep=4pt}
+
+% Definición del ancho de las dos columnas para el cuerpo del CV
+\newcolumntype{L}{>{\raggedright\arraybackslash\scshape\large\bfseries}p{0.22\textwidth}}
+% Izquierda: Títulos grandes
+\newcolumntype{R}{>{\raggedright\arraybackslash}p{0.73\textwidth}}
+% Derecha: Contenido
+
+\begin{document}
+
+\pagestyle{empty}
+
+% ==========================================
+% CABECERA COMPLETA (Todo el ancho de la página)
+% ==========================================
+\noindent
+\begin{tabular}{@{}p{0.5\textwidth}p{0.5\textwidth}@{}}
+    \textbf{\LARGE Ivan Javier Gordillo Solís} & \textbf{LinkedIn:}
+    \href{https://linkedin.com/in/smol-ivan}{linkedin.com/in/smol-ivan} \\
+    Ingeniería en Computación -- UAM-Cuajimalpa & \textbf{Email:}
+    \href{mailto:gordillosolis@icloud.com}{gordillosolis@icloud.com} \\
+    Cuajimalpa, CDMX, México & \textbf{GitHub:}
+    \href{https://github.com/smol-ivan}{github.com/smol-ivan} \\
+    \textbf{Teléfono:} +52 55 5050 9844 & \textbf{Website:}
+    \href{https://github.com/smol-ivan}{github.com/smol-ivan} \\
+\end{tabular}
+
+\vspace{25pt} % Espacio elegante antes de iniciar la doble columna
+
+% ==========================================
+% CUERPO DEL CV (Estructura de doble columna)
+% ==========================================
+\noindent
+\begin{longtable}{@{} L R @{}}
+
+    % --- PERFIL ---
+    ABOUT ME & Estudiante de Ingeniería en Computación con sólida
+    base en sistemas distribuidos, entornos Linux y automatización de
+    procesos. Certificado de fundamentos en DevOps y SRE por The
+    Linux Foundation, con experiencia en análisis de datos (Python y
+    SQL) y resolución de problemas técnicos. Capacidad de aprendizaje
+    rápido y adaptabilidad para optimización de tareas operativas. \\
+    & \\[-0.5em]
+
+    % --- CERTIFICACIONES ---
+    CERTIFICA- \newline TIONS & \textbf{Introduction to DevOps and
+    Site Reliability Engineering (LFS162)} \\
+    & The Linux Foundation $\cdot$ ID: LF-m09l63bbb3 \hfill Abril 2026 \\
+    & \\[-0.5em]
+
+    % --- EDUCACIÓN ---
+    EDUCATION & \textbf{Ingeniería en Computación (En curso)} \\
+    & Universidad Autónoma Metropolitana -- Cuajimalpa $\cdot$ CDMX,
+    México \hfill 2022 -- 2027 \\
+    & \\[-0.5em]
+
+    % --- PROYECTOS RELEVANTES ---
+    PROJECTS & \textbf{Optimización de portafolios con PSO} \\
+    & \href{https://github.com/smol-ivan}{Repositorio} $\cdot$
+    \href{https://github.com/smol-ivan}{Sitio Web} \hfill Proyecto Destacado
+    \begin{itemize}
+        \item Dashboard web con Streamlit para experimentación y
+            visualización en tiempo real para distintas configuraciones.
+        \item Análisis y procesamiento de series de tiempo
+            financieras (datos diarios 2020-2024 de 6 activos)
+            aplicando PSO para optimizar la asignación de portafolio.
+        \item Implementación del algoritmo Particle Swarm
+            Optimization (PSO) para la toma de decisiones basada en
+            riesgo y retorno.
+    \end{itemize} \\
+
+    & \textbf{Problema de Rutas Vehiculares (VRP)} \\
+    & Motor de Optimización \hfill Proyecto de Investigación
+    \begin{itemize}
+        \item Desarrollo de un motor de optimización mediante
+            inteligencia de enjambre.
+        \item Modelado matemático y simulación de escenarios de
+            exploración/explotación adaptativa para eficiencia de rutas.
+    \end{itemize} \\
+
+    % & \textbf{Sistema Distribuido -- Tengo Sed} \\
+    % & Desarrollo en Robótica \hfill Proyecto Académico
+    % \begin{itemize}
+    %     \item Mantenimiento y mejora de un sistema distribuido en
+    %         ROS2 para la gestión autónoma de riesgo mediante robot
+    %         móvil, incluyendo simulación en Gazebo y comunicación entre nodos.
+    % \end{itemize} \\
+    % [-0.5em]
+
+    % --- HABILIDADES ---
+    SKILLS & \textbf{Sistemas y DevOps:} Linux, Git, Docker \vspace{3pt} \\
+    & \textbf{Análisis de datos y vis.:} Python (Pandas, Numpy,
+    Matplotlib), SQL, Streamlit \vspace{3pt} \\
+    & \textbf{Inteligencia Artificial:} Algoritmos bio-inspirados
+    \vspace{3pt} \\
+    & \textbf{Desarrollo de Software:} C/C++, Rust, NodeJS, React,
+    Astro \vspace{3pt} \\
+    & \textbf{Sistemas Embebidos:} ROS2, Gazebo, Raspberry Pi, ARM assembly \\
+
+\end{longtable}
+
+\end{document}
