@@ -13,7 +13,7 @@
 }
 
 % Configuración de las listas internas
-\setlist[itemize]{leftmargin=*,noitemsep,topsep=2pt,bottomsep=4pt}
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=2pt,parsep=0pt}
 
 % Definición del ancho de las dos columnas para el cuerpo del CV
 \newcolumntype{L}{>{\raggedright\arraybackslash\scshape\large\bfseries}p{0.22\textwidth}}
@@ -26,21 +26,27 @@
 \pagestyle{empty}
 
 % ==========================================
-% CABECERA COMPLETA (Todo el ancho de la página)
+% CABECERA COMPLETA (Nombre centrado + línea)
 % ==========================================
+\begin{center}
+    {\LARGE\textbf{Ivan Javier Gordillo Solis}}
+\end{center}
+
+\vspace{4pt}
+
 \noindent
 \begin{tabular}{@{}p{0.5\textwidth}p{0.5\textwidth}@{}}
-    \textbf{\LARGE Ivan Javier Gordillo Solís} & \textbf{LinkedIn:}
-    \href{https://linkedin.com/in/smol-ivan}{linkedin.com/in/smol-ivan} \\
-    Ingeniería en Computación -- UAM-Cuajimalpa & \textbf{Email:}
+    \textbf{LinkedIn:}
+    \href{https://www.linkedin.com/in/smol-ivan/}{linkedin.com/in/smol-ivan}
+    & \textbf{Email:}
     \href{mailto:gordillosolis@icloud.com}{gordillosolis@icloud.com} \\
-    Cuajimalpa, CDMX, México & \textbf{GitHub:}
-    \href{https://github.com/smol-ivan}{github.com/smol-ivan} \\
-    \textbf{Teléfono:} +52 55 5050 9844 & \textbf{Website:}
-    \href{https://github.com/smol-ivan}{github.com/smol-ivan} \\
+    \textbf{Website:} \href{https://www.smol-ivan.xyz}{smol-ivan.xyz}
+    & \textbf{Phone:} +52 55 5050 9844 \\
 \end{tabular}
 
-\vspace{25pt} % Espacio elegante antes de iniciar la doble columna
+\noindent\rule{\textwidth}{0.4pt}
+
+\vspace{4pt}
 
 % ==========================================
 % CUERPO DEL CV (Estructura de doble columna)
@@ -49,68 +55,129 @@
 \begin{longtable}{@{} L R @{}}
 
     % --- PERFIL ---
-    ABOUT ME & Estudiante de Ingeniería en Computación con sólida
-    base en sistemas distribuidos, entornos Linux y automatización de
-    procesos. Certificado de fundamentos en DevOps y SRE por The
-    Linux Foundation, con experiencia en análisis de datos (Python y
-    SQL) y resolución de problemas técnicos. Capacidad de aprendizaje
-    rápido y adaptabilidad para optimización de tareas operativas. \\
-    & \\[-0.5em]
+    ABOUT ME & \textit{Computer Engineering student based in CDMX, Mexico.
+        Passionate about
+        infrastructure and software development, with hands-on experience
+        in Linux environments. Foundational knowledge of DevOps and SRE
+        practices, with a focus on solving technical problems through
+        data analysis and process improvement. Eager to take on new
+    challenges that combine practical application with continuous learning.} \\
+    & \\[2pt]
 
-    % --- CERTIFICACIONES ---
-    CERTIFICA- \newline TIONS & \textbf{Introduction to DevOps and
-    Site Reliability Engineering (LFS162)} \\
-    & The Linux Foundation $\cdot$ ID: LF-m09l63bbb3 \hfill Abril 2026 \\
-    & \\[-0.5em]
+    CERTIFICATIONS & \textbf{Introduction to DevOps and SRE --
+    \textit{LFS162} } \\
+    & \textit{The Linux Foundation -- ID: LF-m09l63bbb3 \hfill Apr.\ 2026}
+    \begin{itemize}
+        \item Completed comprehensive training on bridging software
+            development and operational workflows using modern
+            cloud-native frameworks.
+    \end{itemize} \\
+    & \\[2pt]
 
     % --- EDUCACIÓN ---
-    EDUCATION & \textbf{Ingeniería en Computación (En curso)} \\
-    & Universidad Autónoma Metropolitana -- Cuajimalpa $\cdot$ CDMX,
-    México \hfill 2022 -- 2027 \\
-    & \\[-0.5em]
-
-    % --- PROYECTOS RELEVANTES ---
-    PROJECTS & \textbf{Optimización de portafolios con PSO} \\
-    & \href{https://github.com/smol-ivan}{Repositorio} $\cdot$
-    \href{https://github.com/smol-ivan}{Sitio Web} \hfill Proyecto Destacado
-    \begin{itemize}
-        \item Dashboard web con Streamlit para experimentación y
-            visualización en tiempo real para distintas configuraciones.
-        \item Análisis y procesamiento de series de tiempo
-            financieras (datos diarios 2020-2024 de 6 activos)
-            aplicando PSO para optimizar la asignación de portafolio.
-        \item Implementación del algoritmo Particle Swarm
-            Optimization (PSO) para la toma de decisiones basada en
-            riesgo y retorno.
-    \end{itemize} \\
-
-    & \textbf{Problema de Rutas Vehiculares (VRP)} \\
-    & Motor de Optimización \hfill Proyecto de Investigación
-    \begin{itemize}
-        \item Desarrollo de un motor de optimización mediante
-            inteligencia de enjambre.
-        \item Modelado matemático y simulación de escenarios de
-            exploración/explotación adaptativa para eficiencia de rutas.
-    \end{itemize} \\
-
-    % & \textbf{Sistema Distribuido -- Tengo Sed} \\
-    % & Desarrollo en Robótica \hfill Proyecto Académico
+    EDUCATION & \textbf{Computer Engineering} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Oct.\ 2022 --2027} \\
     % \begin{itemize}
-    %     \item Mantenimiento y mejora de un sistema distribuido en
-    %         ROS2 para la gestión autónoma de riesgo mediante robot
-    %         móvil, incluyendo simulación en Gazebo y comunicación entre nodos.
+    %     \item Awards: James McGill entrance scholarship, Dr.\ Brian C.\
+    %         Smith Prize, Faculty of Science Scholarship, Women
+    %         Associates Of McGill Scholarship, Dean's Honour List
+    %         prize.
+    %     \item GPA: 3.87 / 4.0
     % \end{itemize} \\
-    % [-0.5em]
+    & \\[2pt]
 
-    % --- HABILIDADES ---
-    SKILLS & \textbf{Sistemas y DevOps:} Linux, Git, Docker \vspace{3pt} \\
-    & \textbf{Análisis de datos y vis.:} Python (Pandas, Numpy,
-    Matplotlib), SQL, Streamlit \vspace{3pt} \\
-    & \textbf{Inteligencia Artificial:} Algoritmos bio-inspirados
-    \vspace{3pt} \\
-    & \textbf{Desarrollo de Software:} C/C++, Rust, NodeJS, React,
-    Astro \vspace{3pt} \\
-    & \textbf{Sistemas Embebidos:} ROS2, Gazebo, Raspberry Pi, ARM assembly \\
+    % --- SKILLS ---
+    SKILLS & \textbf{Languages:} Python, Rust, C, Bash \\
+    & \textbf{Tools \& Infrastructure:} Linux, Git, Docker,
+    DevOps/SRE principles \\
+    & \textbf{Frameworks \& Libraries:} Streamlit, NumPy, Pandas \\
+    & \textbf{Methodologies:} Swarm Intelligence (PSO), Mathematical Modeling, Data Analysis \\
+    & \\[2pt]
+
+    % --- EXPRIENCIA ---
+    PROJECTS & \textbf{Portfolio Optimization} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Jul. \ 2026}
+    \begin{itemize}
+        \item Web dashboard using Streamlit for real-time
+            experimentation and visualization of different configurations
+        \item Analysis and processing of financial time series (daily
+            data from 2020-2024 for 6 assets) applying PSO to
+            optimize portfolio allocation
+        \item Implementation of the Particle Swarm Optimization (PSO)
+            algorithm for risk-return based decision making
+    \end{itemize} \\
+    & \\[1pt]
+    & \textbf{Vehicle Routing Problem (VRP)} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Sep. \ 2025}
+    \begin{itemize}
+        \item Development of an optimization engine using swarm intelligence
+        \item Mathematical modeling and simulation of adaptive
+            exploration/exploitation scenarios for route efficiency
+    \end{itemize} \\
+    & \\[1pt]
+    & \textbf{Distributed System – Tengo Sed (I'm Thirsty)} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Jun. \ 2025}
+    \begin{itemize}
+        \item Maintenance and improvement by switching to an
+            asynchronous paradigm preventing system freezing of a
+            distributed system in
+            ROS2 for autonomous risk management using a mobile robot,
+            including simulation in Gazebo and communication between nodes.
+    \end{itemize} \\
+    & \\[2pt]
+
+    % WORK \newline EXPERIENCE & \textbf{Software Engineer} \\
+    % & Palantir $\cdot$ Seattle, WA, United States \hfill Sept.\ 2024 --
+    % Present
+    % \begin{itemize}
+    %     \item Implementing and maintaining the core front-end
+    %         infrastructure for Palantir's software platform.
+    % \end{itemize} \\
+
+    % & Microsoft $\cdot$ Seattle, WA, United States \hfill Feb.\ 2022 --
+    % Sept.\ 2024
+    % \begin{itemize}
+    %     \item Member of the TypeScript tooling team; delivered a new
+    %         VS ESLint experience powered by the Language Server
+    %         Protocol (LSP).
+    %     \item Implemented the 2022 version of the Angular language
+    %         service extension.
+    %     \item Designed the first version of the base protocol
+    %         specification used by LSP, among other contributions to
+    %         enrich the web development experience in Visual Studio.
+    % \end{itemize} \\
+    %
+    % & \textbf{Software Engineering Intern (Windows)} \\
+    % & Microsoft $\cdot$ Montréal, QC \hfill Jun.\ 2021 -- Aug.\ 2021
+    % \begin{itemize}
+    %     \item Implemented a web component that previews a progressive
+    %         web app on different platforms based on its web manifest;
+    %         incorporated into the PWABuilder website and released as
+    %         an open-source project.
+    %     \item Delivered a Windows 11 simulator reproducing the
+    %         experience of such websites on the new operating system.
+    % \end{itemize} \\
+    %
+    % & \textbf{Teaching Assistant (TA)} \\
+    % & McGill University $\cdot$ Montréal, Canada \hfill Jan.\ 2019 --
+    % Dec.\ 2021
+    % \begin{itemize}
+    %     \item Held office hours, managed tutorial/practice sessions,
+    %         invigilated midterm and final examinations, among other
+    %         tasks.
+    %     \item Recipient of the Computer Science Teaching Assistant
+    %         award for Winter 2021.
+    % \end{itemize} \\
+    %
+    % & \textbf{Data Science Intern (Environment, Health and Safety
+    % Department)} \\
+    % & Kruger Inc.\ $\cdot$ Montréal, Canada \hfill Jul.\ 2018 -- Aug.\
+    % 2018
+    % \begin{itemize}
+    %     \item Responsible for data analysis from several surveys.
+    %     \item Collaborated on minor department projects (creation of
+    %         data banks, translation of documents).
+    % \end{itemize} \\
 
 \end{longtable}
 
