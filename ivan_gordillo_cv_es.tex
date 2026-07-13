@@ -1,0 +1,124 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[left=0.55in,top=0.75in,right=0.55in,bottom=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{array}
+
+% Configuración de enlaces
+\hypersetup{
+    colorlinks=true,
+    urlcolor=black,
+}
+
+% Configuración de las listas internas
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=2pt,parsep=0pt}
+
+% Definición del ancho de las dos columnas para el cuerpo del CV
+\newcolumntype{L}{>{\raggedright\arraybackslash\scshape\large\bfseries}p{0.22\textwidth}}
+% Izquierda: Títulos grandes
+\newcolumntype{R}{>{\raggedright\arraybackslash}p{0.73\textwidth}}
+% Derecha: Contenido
+
+\begin{document}
+
+\pagestyle{empty}
+
+\begin{center}
+    {\LARGE\textbf{Ivan Javier Gordillo Solis}}
+\end{center}
+
+\vspace{4pt}
+
+\noindent
+\begin{tabular}{@{}p{0.5\textwidth}p{0.5\textwidth}@{}}
+    \textbf{LinkedIn:}
+    \href{https://www.linkedin.com/in/smol-ivan/}{linkedin.com/in/smol-ivan}
+    & \textbf{Email:}
+    \href{mailto:gordillosolis@icloud.com}{gordillosolis@icloud.com} \\
+    \textbf{Sitio web:} \href{https://www.smol-ivan.xyz}{smol-ivan.xyz}
+    & \textbf{Teléfono:} +52 55 5050 9844 \\
+\end{tabular}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\vspace{4pt}
+
+\noindent
+\begin{longtable}{@{} L R @{}}
+
+    % --- PERFIL ---
+    SOBRE MÍ & \textit{Estudiante de Ingeniería en Computación en la UAM
+        Cuajimalpa, con enfoque en desarrollo de software e
+        infraestructura en la nube. Disfruto configurar entornos Linux,
+        trabajar con contenedores y automatizar procesos mediante
+        pipelines de CI/CD. Busco aplicar habilidades sólidas de análisis
+    y automatización de infraestructura en proyectos listos para producción.} \\
+    & \\[2pt]
+
+    CURSOS & \textbf{Introducción a DevOps y SRE --
+    \textit{LFS162} } \\
+    & \textit{The Linux Foundation -- ID: LF-m09l63bbb3 \hfill Abr.\ 2026}
+    \begin{itemize}
+        \item Formación integral para conectar flujos de desarrollo de
+            software y operación, utilizando prácticas modernas
+            cloud-native.
+    \end{itemize} \\
+    & \\[2pt]
+
+    % --- EDUCACIÓN ---
+    EDUCACIÓN & \textbf{Ingeniería en Computación} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, México \hfill Oct.\ 2022 --2027} \\
+    & \\[2pt]
+
+    % --- PROYECTOS ---
+    PROYECTOS & \textbf{Infraestructura Web Personal y Pipeline de CI/CD}
+    \hfill
+    \href{https://github.com/smol-ivan/smol-ivan-web}{\underline{Codigo
+    en GitHub}} \\
+    & \textit{Proyecto personal \hfill Jul.\ 2026}
+    \begin{itemize}
+        \item Diseñé y aprovisioné infraestructura en la nube sobre AWS
+            con Terraform (IaC) para alojar una aplicación web segura en Astro.
+        \item Construí un pipeline automatizado de CI/CD con GitHub
+            Actions para contenedorización con Docker, publicación de
+            imágenes en Amazon ECR y despliegues seguros a una VPS vía SSH.
+        \item Implementé protección de ramas en el repositorio, exigiendo
+            Pull Requests que disparan workflows de CI para validar sintaxis
+            de Astro y asegurar builds multi-stage de Docker antes de
+            fusionar a main.
+        \item Configuré un reverse proxy con Nginx en la VPS para
+            gestionar enrutamiento de dominio personalizado y el ciclo de
+            vida automatizado de certificados SSL/TLS con Let's Encrypt.
+    \end{itemize} \\
+    & \\[1pt]
+    & \textbf{Optimización de Portafolio}
+    \hfill
+    \href{https://github.com/smol-ivan/pso-cryptocurrency}{\underline{Codigo
+    en GitHub}} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, México \hfill Jun. \ 2026}
+    \begin{itemize}
+        \item Desarrollo de dashboard web con Streamlit para
+            experimentación y visualización en tiempo real de
+            diferentes configuraciones.
+        \item Análisis y procesamiento de series de tiempo financieras
+            (datos diarios de 2020-2024 para 6 activos), aplicando PSO para
+            optimizar la asignación del portafolio.
+        \item Implementación del algoritmo Particle Swarm
+            Optimization (PSO) para toma de decisiones con base en
+            riesgo-rendimiento.
+    \end{itemize} \\
+    & \\[2pt]
+
+    % --- HABILIDADES ---
+    HABILIDADES & \textbf{Lenguajes:} Python, Rust, C, Bash, SQL\\
+    & \textbf{Herramientas:} Linux, Git, Docker, Terraform, AWS (ECR, EC2),
+    GitHub Actions, Nginx \\
+    & \textbf{Frameworks y librerías:} Astro, Streamlit, NumPy, Pandas \\
+    & \textbf{Metodologías:} CI/CD, Infrastructure as Code (IaC),
+    Análisis de datos \\
+
+\end{longtable}
+
+\end{document}
