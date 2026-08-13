@@ -5,6 +5,8 @@
 \usepackage{hyperref}
 \usepackage{longtable}
 \usepackage{array}
+% \usepackage[sdefault]{FiraSans}
+% \usepackage[default]{lato}
 
 % Configuración de enlaces
 \hypersetup{
@@ -49,75 +51,80 @@
 \begin{longtable}{@{} L R @{}}
 
     % --- PERFIL ---
-    SOBRE MÍ & \textit{Estudiante de Ingeniería en Computación en la UAM
-        Cuajimalpa, con enfoque en desarrollo de software e
-        infraestructura en la nube. Disfruto configurar entornos Linux,
-        trabajar con contenedores y automatizar procesos mediante
-        pipelines de CI/CD. Busco aplicar habilidades sólidas de análisis
-    y automatización de infraestructura en proyectos listos para producción.} \\
+    SOBRE MÍ & \textit{Estudiante de Ingeniería en Computación con
+        experiencia práctica construyendo infraestructura en la nube,
+        aplicaciones serverless y pipelines de CI/CD. He diseñado y
+        desplegado sistemas basados en AWS utilizando Terraform,
+        SAM/CloudFormation, Docker y GitHub Actions, con enfoque en
+    automatización e infraestructura confiable.} \\
     & \\[2pt]
 
-    CURSOS & \textbf{Introducción a DevOps y SRE --
-    \textit{LFS162} } \\
-    & \textit{The Linux Foundation -- ID: LF-m09l63bbb3 \hfill Abr.\ 2026}
+    % --- PROYECTOS ---
+    PROYECTOS & \textbf{Plataforma Serverless de Sincronización de Video}
+    \hfill
+    \href{https://github.com/smol-ivan/smol-tube}{\underline{Código
+    en GitHub}} \\
+    & \textit{Proyecto personal \hfill Ago.\ 2026}
     \begin{itemize}
-        \item Formación integral para conectar flujos de desarrollo de
-            software y operación, utilizando prácticas modernas
-            cloud-native.
+        \item Desarrollé una plataforma en tiempo real para
+            sincronizar la reproducción de YouTube y chat en salas
+            compartidas, utilizando un monorepo en TypeScript y un
+            backend serverless en AWS.
+        \item Diseñé el backend con API Gateway WebSockets, Lambda y
+            DynamoDB, gestionando la infraestructura mediante AWS
+            SAM/CloudFormation.
+        \item Desplegué el frontend en Astro sobre S3 y CloudFront,
+            con invalidación automática de caché a través del
+            pipeline de despliegue.
+    \end{itemize} \\
+    & \\[1pt]
+
+    & \textbf{Infraestructura Web Personal y Pipeline de CI/CD}
+    \hfill
+    \href{https://github.com/smol-ivan/smol-ivan-web}{\underline{Código
+    en GitHub}} \\
+    & \textit{Proyecto personal \hfill Jul.\ 2026}
+    \begin{itemize}
+        \item Aprovisioné infraestructura en AWS con Terraform y
+            desplegué una aplicación en Astro detrás de un reverse
+            proxy Nginx con gestión automatizada de certificados TLS.
+        \item Construí un pipeline de CI/CD con GitHub Actions que
+            valida pull requests, genera imágenes Docker multi-stage,
+            las publica en Amazon ECR y despliega la aplicación en un
+            VPS mediante SSH.
+    \end{itemize} \\
+    & \\[1pt]
+
+    & \textbf{Optimización de Portafolio}
+    \hfill
+    \href{https://github.com/smol-ivan/pso-cryptocurrency}{\underline{Código
+    en GitHub}} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, México \hfill May.\ 2026}
+    \begin{itemize}
+        \item Desarrollé un dashboard web con Streamlit para la
+            experimentación y visualización en tiempo real de
+            configuraciones de portafolios financieros.
+        \item Procesé datos históricos de series de tiempo
+            financieras e implementé el algoritmo Particle Swarm
+            Optimization (PSO) para la toma de decisiones en
+            asignación de activos según riesgo-rendimiento.
     \end{itemize} \\
     & \\[2pt]
 
     % --- EDUCACIÓN ---
     EDUCACIÓN & \textbf{Ingeniería en Computación} \\
-    & \textit{UAM Cuajimalpa $\cdot$ CDMX, México \hfill Oct.\ 2022 --2027} \\
-    & \\[2pt]
-
-    % --- PROYECTOS ---
-    PROYECTOS & \textbf{Infraestructura Web Personal y Pipeline de CI/CD}
-    \hfill
-    \href{https://github.com/smol-ivan/smol-ivan-web}{\underline{Codigo
-    en GitHub}} \\
-    & \textit{Proyecto personal \hfill Jul.\ 2026}
-    \begin{itemize}
-        \item Diseñé y aprovisioné infraestructura en la nube sobre AWS
-            con Terraform (IaC) para alojar una aplicación web segura en Astro.
-        \item Construí un pipeline automatizado de CI/CD con GitHub
-            Actions para contenedorización con Docker, publicación de
-            imágenes en Amazon ECR y despliegues seguros a una VPS vía SSH.
-        \item Implementé protección de ramas en el repositorio, exigiendo
-            Pull Requests que disparan workflows de CI para validar sintaxis
-            de Astro y asegurar builds multi-stage de Docker antes de
-            fusionar a main.
-        \item Configuré un reverse proxy con Nginx en la VPS para
-            gestionar enrutamiento de dominio personalizado y el ciclo de
-            vida automatizado de certificados SSL/TLS con Let's Encrypt.
-    \end{itemize} \\
-    & \\[1pt]
-    & \textbf{Optimización de Portafolio}
-    \hfill
-    \href{https://github.com/smol-ivan/pso-cryptocurrency}{\underline{Codigo
-    en GitHub}} \\
-    & \textit{UAM Cuajimalpa $\cdot$ CDMX, México \hfill Jun. \ 2026}
-    \begin{itemize}
-        \item Desarrollo de dashboard web con Streamlit para
-            experimentación y visualización en tiempo real de
-            diferentes configuraciones.
-        \item Análisis y procesamiento de series de tiempo financieras
-            (datos diarios de 2020-2024 para 6 activos), aplicando PSO para
-            optimizar la asignación del portafolio.
-        \item Implementación del algoritmo Particle Swarm
-            Optimization (PSO) para toma de decisiones con base en
-            riesgo-rendimiento.
-    \end{itemize} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, México \hfill Oct.\ 2022 -- 2027} \\
     & \\[2pt]
 
     % --- HABILIDADES ---
-    HABILIDADES & \textbf{Lenguajes:} Python, Rust, C, Bash, SQL\\
-    & \textbf{Herramientas:} Linux, Git, Docker, Terraform, AWS (ECR, EC2),
-    GitHub Actions, Nginx \\
-    & \textbf{Frameworks y librerías:} Astro, Streamlit, NumPy, Pandas \\
-    & \textbf{Metodologías:} CI/CD, Infrastructure as Code (IaC),
-    Análisis de datos \\
+    HABILIDADES & \textbf{Nube y DevOps:} AWS, Terraform, AWS SAM,
+    Docker, GitHub Actions, Nginx, Linux, Git \\
+    & \textbf{Lenguajes:} TypeScript, Python, Bash, SQL \\
+    & \textbf{Frameworks y librerías:} Node.js, Astro, Streamlit,
+    NumPy, Pandas \\
+    & \textbf{Prácticas:} Arquitectura Serverless, Infraestructura
+    como Código (IaC), CI/CD \\
+    & \\[2pt]
 
 \end{longtable}
 
