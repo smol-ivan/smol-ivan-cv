@@ -4,6 +4,7 @@
 \usepackage{enumitem}
 \usepackage{hyperref}
 \usepackage{longtable}
+
 \usepackage{array}
 
 % Configuración de enlaces
@@ -50,92 +51,92 @@
 
     % --- PERFIL ---
     ABOUT ME & \textit{Computer Engineering student based in CDMX,
-        Mexico. With a focus on software development and cloud
-        infrastructure. I enjoy the pain in configuring Linux
-        environments, containerization, and automation through CI/CD
-        pipelines. Aiming to apply strong analytical and infrastructure
-    automation skills to production-ready projects.} \\
+        Mexico, focusing on cloud infrastructure, DevOps, and
+        software engineering. Demostrated ability in provisioning
+        serverless architectures, containerized workflows, and automated
+        CI/CD pipelines. Driven by clean software design and
+        Infrastructure as Code (IaC) principles to build scalable,
+    reliable systems.} \\
     & \\[2pt]
 
-    CERTIFICATIONS & \textbf{Introduction to DevOps and SRE --
-    \textit{LFS162} } \\
-    & \textit{The Linux Foundation -- ID: LF-m09l63bbb3 \hfill Apr.\ 2026}
+    % --- EXPERIENCIA / PROYECTOS ---
+
+    PROJECTS & \textbf{Serverless Video Synchronization Platform}
+    \hfill
+    \href{https://github.com/smol-ivan/smol-tube}{\underline{GitHub
+    repository}} \\
+    & \textit{Personal Project \hfill Aug.\ 2026}
     \begin{itemize}
-        \item Completed comprehensive training on bridging software
-            development and operational workflows using modern
-            cloud-native frameworks.
+        \item Engineered a full-stack serverless platform in a
+            TypeScript monorepo to synchronize YouTube video playback
+            and real-time chat across shared rooms.
+        \item Architected a backend on AWS using SAM/CloudFormation
+            (IaC), leveraging API Gateway WebSockets, Lambda, and
+            DynamoDB for low-latency state persistence.
+        \item Deployed an Astro frontend hosted on AWS S3 and
+            distributed globally via CloudFront CDN with automated
+            cache invalidation upon pipeline execution.
     \end{itemize} \\
-    & \\[2pt]
+    & \\[1pt]
 
-    % --- EDUCACIÓN ---
-    EDUCATION & \textbf{Computer Engineering} \\
-    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Oct.\ 2022 --2027} \\
-    & \\[2pt]
-
-    % --- EXPRIENCIA ---
-
-    PROJECTS & \textbf{Personal Web Infrastructure \& CI/CD Pipeline}
+    & \textbf{Personal Web Infrastructure \& CI/CD Pipeline}
     \hfill
     \href{https://github.com/smol-ivan/smol-ivan-web}{\underline{GitHub
     repository}} \\
     & \textit{Personal Project \hfill Jul.\ 2026}
     \begin{itemize}
-        \item Designed and provisioned cloud infrastructure on AWS
-            using Terraform (IaC) to host a secure Astro web application.
-        \item Built a automated CI/CD pipeline with GitHub Actions to
-            containerize the application via Docker, push images to
-            Amazon ECR, and orchestrate secure deployments to a VPS via SSH.
-        \item Enforced repository branch protection mechanisms,
-            requiring Pull Requests that automatically trigger CI
-            workflows to validate Astro syntax and ensure successful
-            multi-stage Docker builds before merging to main.
-        \item Configured an Nginx reverse proxy within the VPS to
-            manage custom domain routing and automated SSL/TLS
-            certificate lifecycle via Let's Encrypt.
+        \item Provisioned cloud infrastructure on AWS using Terraform
+            (IaC) to host an Astro web application backed by an Nginx
+            reverse proxy with automated Let's Encrypt SSL/TLS management.
+        \item Built automated CI/CD workflows with GitHub Actions to
+            execute PR validation, orchestrate multi-stage Docker
+            builds, push images to Amazon ECR, and deploy to a VPS via SSH.
     \end{itemize} \\
     & \\[1pt]
+
     & \textbf{Portfolio Optimization}
     \hfill
     \href{https://github.com/smol-ivan/pso-cryptocurrency}{\underline{GitHub
     repository}} \\
-    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Jun. \ 2026}
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill May.\ 2026}
     \begin{itemize}
-        \item Web dashboard using Streamlit for real-time
-            experimentation and visualization of different configurations
-        \item Analysis and processing of financial time series (daily
-            data from 2020-2024 for 6 assets) applying PSO to
-            optimize portfolio allocation
-        \item Implementation of the Particle Swarm Optimization (PSO)
-            algorithm for risk-return based decision making
+        \item Developed a web dashboard using Streamlit for real-time
+            experimentation and visualization of financial portfolio
+            configurations.
+        \item Processed historical financial time series data and
+            implemented the Particle Swarm Optimization (PSO)
+            algorithm for risk-return allocation decision-making.
     \end{itemize} \\
-    % & \\[1pt]
-    % & \textbf{Vehicle Routing Problem (VRP)} \\
-    % & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Sep. \ 2025}
-    % \begin{itemize}
-    %     \item Development of an optimization engine using swarm intelligence
-    %     \item Mathematical modeling and simulation of adaptive
-    %         exploration/exploitation scenarios for route efficiency
-    % \end{itemize} \\
-    % & \\[1pt]
-    % & \textbf{Distributed System – Tengo Sed (I'm Thirsty)} \\
-    % & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Jun. \ 2025}
-    % \begin{itemize}
-    %     \item Maintenance and improvement by switching to an
-    %         asynchronous paradigm preventing system freezing of a
-    %         distributed system in
-    %         ROS2 for autonomous risk management using a mobile robot,
-    %         including simulation in Gazebo and communication between nodes.
-    % \end{itemize} \\
     & \\[2pt]
 
-    % --- SKILLS ---
-    SKILLS & \textbf{Languages:} Python, Rust, C, Bash, SQL\\
-    & \textbf{Tools:} Linux, Git, Docker, Terraform, AWS (ECR, EC2),
-    GitHub Actions, Nginx \\
-    & \textbf{Frameworks \& Libraries:} Astro, Streamlit, NumPy, Pandas \\
-    & \textbf{Methodologies:} CI/CD, Infrastructure as Code (IaC),
-    Data Analysis \\
+    % --- EDUCACIÓN ---
+    EDUCATION & \textbf{Computer Engineering} \\
+    & \textit{UAM Cuajimalpa $\cdot$ CDMX, Mexico \hfill Oct.\ 2022 -- 2027} \\
     & \\[2pt]
+
+    % SKILLS & \textbf{Languages:} TypeScript, Python, Rust, C, Bash, SQL \\
+    % & \textbf{Cloud Platforms:} AWS (Serverless Ecosystem, S3,
+    % CloudFront, ECR/EC2) \\
+    % & \textbf{DevOps \& Tools:} Terraform, AWS SAM, Docker, GitHub
+    % Actions (CI/CD), Nginx, Linux, Git \\
+    % & \textbf{Frameworks:} Astro, Node.js, Streamlit \\
+
+    % SKILLS & \textbf{Cloud \& Infrastructure:} AWS (Lambda,
+    % DynamoDB, API Gateway, CloudFront), Terraform, AWS SAM, Docker, Nginx \\
+    % & \textbf{DevOps \& Automation:} GitHub Actions (CI/CD),
+    % Infrastructure as Code (IaC), Linux, Git \\
+    % & \textbf{Languages \& Runtimes:} TypeScript, Python, Rust, C,
+    % Bash, SQL, Node.js \\
+    % & \textbf{Frameworks \& Tools:} Astro, Streamlit, NumPy, Pandas \\
+    % & \\[2pt]
+
+    SKILLS & \textbf{Cloud \& DevOps:} AWS, Terraform, AWS SAM,
+    Docker, GitHub Actions, Nginx, Linux, Git \\
+    & \textbf{Languages:} TypeScript, Python, Rust, C, Bash, SQL \\
+    & \textbf{Frameworks \& Libraries:} Node.js, Astro, Streamlit,
+    NumPy, Pandas \\
+    & \textbf{Practices:} Serverless Architecture, Infrastructure as
+    Code (IaC), CI/CD \\
 
 \end{longtable}
 
